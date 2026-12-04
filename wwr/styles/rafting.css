@@ -533,17 +533,16 @@ input[type="checkbox"] {
     vertical-align: bottom;
 }
 
-button[type="submit"]{
-    margin-top: 10px;
+.button-contact{
     width: 100%;
-    background-color: navy;
+    background-color: var(--primary-color);
     color: #fff;
     border: none;
     border-radius: .5rem;
     padding: 0.7rem .75rem;
     font-size: 1.1rem;
     cursor: pointer;
-    margin: auto;
+    margin: 10px auto;
 }
 
 .purposes {
@@ -627,3 +626,63 @@ td {
     padding: 10px;
     text-align: center;
 }
+
+
+/* begin newsletter */
+.newsletter-container {
+    background-color: var(--accent2-color);
+    margin: 16px 0;
+}
+
+.newsletter {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    margin-bottom: 10px;
+}
+
+.newsletter p {
+    color: var(--body-color);
+    margin-bottom: 20px;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+.newsletter-form .form-item {
+    display: grid;
+    align-items: center;
+}
+
+.newsletter-form .label-narrow {
+    grid-template-columns: 1fr 3fr;
+}
+
+.newsletter-form input {
+    padding: 0.5rem;
+    font-size: 1.1rem;
+    border: 1px solid #3333332d;
+    border-radius: .5rem;
+}
+
+.newsletter-button {
+    margin-top: 10px;
+    width: 200px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: .5rem;
+    padding: 0.7rem .75rem;
+    font-size: 1.1rem;
+    margin: auto;
+}
+
+/*end news letter */
