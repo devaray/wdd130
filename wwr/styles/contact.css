@@ -1,9 +1,9 @@
 
 /* Contact page */
-#about-title {
+.contact-title {
     color: #333;
     font-weight: 600;
-    margin: 15px 0px;
+    margin: 30px 0px;
 }
 
 iframe {

@@ -38,54 +38,209 @@ a {
 }
 
 header {
-    background-color: #eff0f0;
+    background-color: var(--primary-color);
     display: grid;
     grid-template-columns: 120px 1fr;
     padding: 20px;
     align-items: center;
     justify-content: center;
+    position: relative;
+}
+
+.header-home {
+    background-color: #124f84ce;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
 }
 
 header .logo {
     display: flex;
     align-items: center;
     justify-content: center;
-
+  
 }
 
 header img {
     width: 80px;
+    border-radius: 50%;
 }
 
 header nav {
     margin: 0px;
     display: flex;
     justify-content: center;
+    
 }
 
 header ul {
     display: flex;
     flex-direction: row;
+    justify-content: space-around;
     gap: 0;
+    min-width: 100%;
 }
 
 header ul li {
     padding: 10px 30px;
     list-style: none;
-    background-color: #fff;
-    border: 1px solid #000;
     margin-left: -1px;
+    
 }
 
 header a {
-    color: var(--primary-color);
+    color: #fff;
     text-decoration: none;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.8); 
 }
 
-.hero {
+h1 {
+    text-align: center;
+}
+
+
+/* Begin hero home */
+.hero-home {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    z-index: 1;
+}
+
+.hero-home article {
+    position: absolute;
+    top: 150px;
+    z-index: 10
+}
+
+.hero-home-img {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.hero-secure-home-img {
+    width: 100%;
+    height: auto;
+    opacity: 0;
+
+}
+
+.home-title {
+    color: #fff;
+}
+
+.hero-home p {
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.8); 
+}
+
+.hero-home a {
+    background-color: #936521;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    width: 300px;
+    height: 40px;
+}
+
+.features {
+    position: relative;
+   z-index: 10;
+}
+
+/* End hero home */
+#section-retreats {
+    position: relative;
+    min-height: 300px;
+}
+
+#section-retreats h2 {
+    margin-bottom: 0px;
+}
+
+#section-retreats p {
+    margin-top: 0px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 200px;
+}
+
+#section-retreats img {
+    width: 100%;
+    height: auto;
+  
+}
+
+#section-retreats article {
+    position: absolute;
+    top: 1.2rem;
+    left: 5%;
+    background-color: #e6f3fedd;
+    z-index: 10;
+    width: 50%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+#section-retreats article a {
+    color: #fff;
+    background-color: var(--primary-color);
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    position: absolute;
+    bottom: -25px;
+    left: 0px;
+    right: 0px;
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    border: 1px solid #fff;
+    border-radius: 10px;
+}
+
+
+/* About page */
+
+/* Begin hero about */
+.hero-about {
     position: relative;
 }
-.title {
+
+.hero-about-img {
+    width: 100%;
+}
+
+.hero-about article {
+    position: absolute;
+    bottom: 10px;
+    background-color: var(--accent2-color);
+    padding: 5px
+}
+
+.hero-about article p {
+    color: #333;
+    padding: 0px;
+}
+
+.hero-about article img {
+    float: right;
+    width: 125px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+.about-title {
     position: absolute;
     top: 40px;
     width: 100%;
@@ -93,38 +248,75 @@ header a {
     background-color: var(--accent1-color);
     color: #fff;
 }
-h1 {
+
+
+/* End of hero about */
+
+
+/* Begin trip hero */
+.trip-home {
+    position: relative;
+    height: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    z-index: 1;
+    overflow: hidden;
+    padding-top: 150px;
+}
+
+
+
+.trip-home-img {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: -1;
+}
+
+.trip-title {
+    color: #fff;
+}
+
+#book-now {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#book-now p {
+    max-width: 800px;
     text-align: center;
 }
 
-.hero-img {
-    width: 100%;
+.trip-call-action {
+    background-color: #936521;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    width: 400px;
+    height: 40px;
+    margin:auto;
+    text-align: center
 }
 
-.hero article {
-    position: absolute;
-    bottom: 10px;
-    background-color: var(--accent2-color);
-    padding: 5px
-}
-
-.hero article p {
-    color: #333;
-    padding: 0px;
-}
-
-.hero article img {
-    float: right;
-    width: 125px;
-    margin-top: 10px;
-    margin-right: 10px;
-}
+/* End trip hero */
 
 h2 {
     font-family: var(--heading-font);
     text-align: center;
     color: var(--primary-color);
-    padding: 10px
+    padding: 10px;
+    margin-bottom: 20px;
 }
 
 .history {
@@ -179,4 +371,107 @@ footer p {
 
 .socialmedia img {
     width: 30px;
+}
+
+.purpose-gallery-container {
+    margin: 16px 0px;
+}
+
+.purpose-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-bottom: 20px;
+   
+}
+
+.purpose-gallery figure {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 0.5rem;
+    position: relative;
+}
+
+.purpose-gallery .icon {
+    position: absolute;
+    top: -20px;
+    left: 0;
+    right: 0;
+    margin: 0 auto; 
+    background-color: #facd88;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.purpose-gallery .icon img {
+    width: 30px;
+    height: 30px;
+   
+}
+
+.purpose-gallery .purpose-image {
+    max-width: 80%;
+    margin: auto;
+    border: 6px solid #e2921a;
+    border-radius: 20px;
+}
+
+.purpose-gallery figcaption {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+/* packages */
+
+.packages-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-bottom: 20px;
+   
+}
+
+.packages-gallery figure {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 0.5rem;
+    position: relative;
+}
+
+
+.packages-gallery .purpose-image {
+    max-width: 80%;
+    margin: auto;
+    border: 6px solid #e2921a;
+    border-radius: 20px;
+}
+
+.packages-gallery figcaption {
+    text-align: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+}
+
+
+.trip-book-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    width: 300px;
+    height: 40px;
+    margin: 20px auto;
+    text-align: center
+}
+
+
+.divider {
+    border-top: 1px solid gray;
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 30px;
 }
